@@ -1,0 +1,6 @@
+[2026-01-11 23:31:23] === Backup Sync Started ===
+[2026-01-11 23:31:24] New backup detected: ha-backup-20260111_233118.tar.gz
+[2026-01-11 23:31:24] Downloading backup from Pi...
+[2026-01-11 23:31:24] ✓ Backup downloaded successfully: 19.38 MB
+[2026-01-11 23:31:24] ✓ Cleared sync flag on Pi
+[2026-01-11 23:31:24] === Sync Completed Successfully ===
